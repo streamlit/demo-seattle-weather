@@ -19,7 +19,7 @@ Just an example Streamlit dashboard exploring the classic Seattle Weather datase
    ```sh
    $ uv venv
 
-   $ .venv/bin/activate
+   $ source .venv/bin/activate
 
    $ uv sync
    ```
